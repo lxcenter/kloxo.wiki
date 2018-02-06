@@ -12,15 +12,15 @@ April 4, 2017
 
 Note: Edit your /etc/hosts and add: 
 
-66.160.179.101 download.lxcenter.org download.lxlabs.com srvc.lxcenter.org
+`66.160.179.101 download.lxcenter.org download.lxlabs.com srvc.lxcenter.org`
 
 Install scripts:
 
-HyperVM Master	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-master.sh
+`HyperVM Master	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-master.sh`
 
-HyperVM Slave	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-slave.sh
+`HyperVM Slave	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-slave.sh`
 
-Kloxo Installer	 wget http://66.160.179.101/download/kloxo/production/kloxo-installer.sh
+`Kloxo Installer	 wget http://66.160.179.101/download/kloxo/production/kloxo-installer.sh`
 
 
 
