@@ -17,8 +17,12 @@ Note: Edit your /etc/hosts and add:
 Install scripts:
 
 HyperVM Master	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-master.sh
+
 HyperVM Slave	 wget http://66.160.179.101/download/hypervm/production/hypervm-install-slave.sh
+
 Kloxo Installer	 wget http://66.160.179.101/download/kloxo/production/kloxo-installer.sh
+
+
 
 
 ### Contribution
