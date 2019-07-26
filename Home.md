@@ -2,13 +2,14 @@ Welcome to the kloxo wiki!
 
 There are still mirrors online,
 
-`Use this mirror: http://66.160.179.101/`
+`Use this mirror: http://66.160.179.101/ or http://75.98.169.138/`
 
 `RPM packages: http://66.160.179.101/download/update/`
 
 Regards,
 Danny.
 April 4, 2017
+july 26, 2019
 
 Note: Edit your /etc/hosts and add: 
 
